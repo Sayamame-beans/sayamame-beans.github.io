@@ -1,4 +1,5 @@
-markdown: CommonMarkGhPages
-commonmark:
-  options: ["UNSAFE"]
+markdown: kramdown
+kramdown: 
+  input: GFM
+  hard_wrap: false
 title: Sayamame-beans.github.io

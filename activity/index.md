@@ -1,6 +1,7 @@
 # 活動内容について
 
-<details><summary>目次</summary><div>
+<details markdown="1">
+<summary>目次</summary>
 
 - [活動内容について](#活動内容について)
   - [概要](#概要)
@@ -38,7 +39,7 @@
       - [mi-reminder](#mi-reminder)
       - [Server Controller](#server-controller)
 
-</div></details>
+</details>
 
 ## 概要
 主にVRChatやMisskeyに関する活動を行っています。
