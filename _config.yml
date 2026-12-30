@@ -1,5 +1,7 @@
 markdown: kramdown
-kramdown: 
+kramdown:
   input: GFM
   hard_wrap: false
-title: Sayamame-beans.github.io
+lang: ja
+title: さやまめ(Sayamame)のページ
+description: さやまめ(Sayamame)のプロフィール、活動内容などを掲載しています。
