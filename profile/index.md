@@ -23,7 +23,7 @@ Booth: [https://sayamame-beans.booth.pm/](https://sayamame-beans.booth.pm/)\
 Qiita: [https://qiita.com/Sayamame](https://qiita.com/Sayamame)\
 Zenn: [https://zenn.dev/sayamame](https://zenn.dev/sayamame)\
 VRChat: [Sayamame](https://vrchat.com/home/user/usr_3010580f-c382-4391-b705-641c5c6c1416) (フレンド申請を承認しないか留めておくことがあります)\
-Resonite: Sayamame (フレンド申請を承認しないか留めておくことがあります)\
+Resonite: Sayamame (フレンド申請を承認しないか留めておくことがあります)
 
 ## 個人情報について
 個人情報の殆どは公開していません。\
